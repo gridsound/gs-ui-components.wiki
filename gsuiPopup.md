@@ -1,18 +1,4 @@
-## Methods :
-
-### `.open( type, title, msg [, value] )`
-* `type` can be equal to `"info"`, `"warning"`, `"error"`, `"confirm"` or `"prompt"`.
-* `title` is the text inside the popup's title.
-* `msg` is what you want to say to your user (the popup's body).
-* `value` is optional and used only if `type` equal `"prompt"`, it's the value inside the input.
-
-### `.open( ... ).then( function( value ) { ... } )`
-The `value` will be the exact same thing that you should receive with `alert()`, `confirm()` and `prompt()`. A boolean for `confirm` and a string for `prompt` (or null if the `prompt` is canceled), and `undefined` for the rest.
-
-### `.close()`
-Force close the dialog. It will trigger the `then` returned by `.open( ... )` like if it was cancelled.
-
-## Example :
+## Example
 
 ``` javascript
 
@@ -38,3 +24,23 @@ setTimeout( function() {
     gsuiPopupInstance.close();
 }, 30 * 1000 );
 ```
+
+## Documentation
+
+### open
+`.open( type, title, msg [, value] )`
+
+* `type` can be equal to `"info"`, `"warning"`, `"error"`, `"confirm"` or `"prompt"`.
+* `title` is the text inside the popup's title.
+* `msg` is what you want to say to your user (the popup's body).
+* `value` is optional and used only if `type` equal `"prompt"`, it's the value inside the input.
+
+### open...then
+`.open( ... ).then( function( value ) { ... } )`
+
+The `value` will be the exact same thing that you should receive with `alert()`, `confirm()` and `prompt()`. A boolean for `confirm` and a string for `prompt` (or null if the `prompt` is canceled), and `undefined` for the rest.
+
+### close
+`.close()`
+
+Force close the dialog. It will trigger the `then` returned by `.open( ... )` like if it was cancelled.
