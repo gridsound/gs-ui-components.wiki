@@ -1,3 +1,7 @@
+## `.setResolution( Number )`
+This method will call `canvas.width = Number;`. It will impact the quality, to have the best quality we need to keep the resolution synced with the `Uint8Array.length`.  
+There is no need to specify another dimension because our spectrum visualization use different colors instead of different heights.
+
 ## `.clear()`
 Clear the canvas by calling `clearRect`.
 
