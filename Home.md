@@ -12,3 +12,6 @@
 [demo](https://codepen.io/mr21/pen/Rpyxwb),
 [code](https://github.com/GridSound/gs-ui-components/tree/master/src/gsuiSpectrum),
 [doc](https://github.com/GridSound/gs-ui-components/wiki/gsuiSpectrum)
+* **gsuiPopup** :
+[code](https://github.com/GridSound/gs-ui-components/tree/master/src/gsuiPopup),
+[doc](https://github.com/GridSound/gs-ui-components/wiki/gsuiPopup)
