@@ -7,7 +7,7 @@
 * **gsuiOscilloscope** :
 [demo](https://codepen.io/mr21/pen/oZqOpg),
 [code](https://github.com/GridSound/gs-ui-components/tree/master/src/gsuiOscilloscope),
-[~~doc~~](https://github.com/GridSound/gs-ui-components/wiki/gsuiOscilloscope)
+[doc](https://github.com/GridSound/gs-ui-components/wiki/gsuiOscilloscope)
 * **gsuiSpectrum** :
 [demo](https://codepen.io/mr21/pen/Rpyxwb),
 [code](https://github.com/GridSound/gs-ui-components/tree/master/src/gsuiSpectrum),
