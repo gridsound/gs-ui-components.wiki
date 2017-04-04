@@ -9,7 +9,7 @@ Calling `setResolution` will not fire another `draw`.
 None of these 5 arguments are optional.
 
 ## `.drawBuffer( buffer<AudioBuffer>, offset<Number>, duration<Number> )`
-This is a shortcut to the complex `.draw` previous method. Here, the method will extracts itself the data from the AudioBuffer, and will can read the `bufferDuration`.  
+This is a shortcut to the complex `.draw` previous method. Here, the method will extracts itself the data from the AudioBuffer, and will can read the `bufferDuration`. The method will take [`numberOfChannels`](https://developer.mozilla.org/en-US/docs/Web/API/AudioBuffer/numberOfChannels) into account.  
 The two last arguments are optional.
 
 ## `.clear()`
