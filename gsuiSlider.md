@@ -2,7 +2,10 @@
 `mySlider.setValue( x );` is the equivalent of `inputElement.value = x;`. It will not fire the `onchange` or `oninput` callbacks.
 
 ## `.axe( String )`
-The `String` can be `"x"` or `"y"`. It will change the axe of the slider, `"y"` for vertical and `"x"` for horizontal. By default it's horizontal.
+The `String` can be `"x"` or `"y"`. It will change the axe of the slider, `"y"` for vertical and `"x"` for horizontal.  
+By default it's horizontal.
 
 ## `.options( Object )`
-By sending an object here, we can specify the `min`, `max`, `step` and `value` attributes of the InputElement. We can also specify another **non-standard** attribute : `startFrom` who will result by drawing a color bar on the slider's track who following the slider's button (see the [demo](https://codepen.io/mr21/pen/Rpqmdb)).
+By sending an object here, we can specify the `min`, `max`, `step` and `value` attributes of the InputElement.  
+We can also specify another **non-standard** attribute : `startFrom` who will result by drawing a color bar on the slider's track who following the slider's button (see the [demo](https://codepen.io/mr21/pen/Rpqmdb)).  
+If `startFrom` is outside `min/max` values, it will be set to the closest bound.
