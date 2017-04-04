@@ -3,7 +3,7 @@ This method will call `canvas.width = width; canvas.height = height;`. It will i
 Calling `setResolution` will not fire another `draw`.
 
 ## `.setPinch( pinch<Number> )`
-`pinch` is a Number between `0` and `1`. It will pinch the extremities of the curve to add a nice effect.  
+`pinch` is a Number between `0` and `1`. It will pinch the extremities of the curve to add a nice round effect.  
 By default the value is `0` (disabled).
 
 ## `.draw( data<Uint8Array> )`
