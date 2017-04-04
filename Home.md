@@ -13,7 +13,7 @@
 [code](https://github.com/GridSound/gs-ui-components/tree/master/src/gsuiSpectrum),
 [doc](https://github.com/GridSound/gs-ui-components/wiki/gsuiSpectrum)
 * **gsuiWaveform** :
-[~~demo~~](https://codepen.io/mr21/pen/xxxxxxxxx),
+[demo](https://codepen.io/mr21/pen/xqBYLg),
 [code](https://github.com/GridSound/gs-ui-components/tree/master/src/gsuiWaveform),
 [doc](https://github.com/GridSound/gs-ui-components/wiki/gsuiWaveform)
 * **gsuiPopup** :
