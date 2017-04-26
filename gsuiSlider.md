@@ -8,10 +8,16 @@ A call to `circular` will specify that the slider has to be circular instead of 
 A call to `linear` will specify that the slider has to be linear instead of circular, `axe` can be `"x"` or `"y"`. It will change the axe of the linear slider, `"y"` for vertical and `"x"` for horizontal.  
 By default it's horizontal.
 
+## `.resize( width<Number>, height<Number> )`
+This method has to be used when the slider has to be resized dynamically in JS. The method will **set** the new dimensions (`width` and `height`) in pixels and perform a redraw.
+
+## `.resized()`
+This method has to be used when the slider has been resized dynamically by CSS or whatever. The method will calculate the new dimension by using [`getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect) and perform a redraw. This action will not change the current dimensions.
+
 ## `.options( opt<Object> )`
 By sending an object here, we can specify the `min`, `max`, `step` and `value` attributes of the InputElement.  
 Specify a `value` will not fire the `onchange` or `oninput` callbacks.  
-We can also specify another **non-standard** attribute : `startFrom` who will result by drawing a color bar on the slider's track who following the slider's button (see the [demo](https://codepen.io/mr21/pen/Rpqmdb)).  
+We can also specify another **non-standard** attribute : `startFrom` who will result by drawing a color bar on the slider's track who following the slider's button (see the demo above).  
 If `startFrom` is outside `min/max` values, it will be set to the closest bound.
 
 ## `.oninput = function( val ) { ... }`
