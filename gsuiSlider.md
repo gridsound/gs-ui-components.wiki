@@ -1,8 +1,11 @@
 ## `.setValue( val<Number> )`
 `mySlider.setValue( val );` is the equivalent of `inputElement.value = val;`. It will not fire the `onchange` or `oninput` callbacks.
 
-## `.axe( axe<String> )`
-`axe` can be `"x"` or `"y"`. It will change the axe of the slider, `"y"` for vertical and `"x"` for horizontal.  
+## `.circular()`
+A call to `circular` will specify that the slider has to be circular instead of linear. By default the slider is not circular.
+
+## `.linear( axe<String> )`
+A call to `linear` will specify that the slider has to be linear instead of circular, `axe` can be `"x"` or `"y"`. It will change the axe of the linear slider, `"y"` for vertical and `"x"` for horizontal.  
 By default it's horizontal.
 
 ## `.options( opt<Object> )`
